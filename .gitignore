@@ -20,6 +20,9 @@ memo.json
 # 예전 앱(doc-compare / contract-scan) 백업 폴더 — 내 컴퓨터에만 두고 GitHub엔 안 올림
 _보관*/
 
+# 실제 계약서 샘플 — 저장소가 공개라 절대 올리면 안 됨 (2026-11-13 추가: 「올리기」 bat이 폴더 전부 올리는데 빠져 있었음)
+계약서(샘플)/
+
 # OS 잡파일
 .DS_Store
 Thumbs.db
